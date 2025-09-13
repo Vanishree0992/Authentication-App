@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --glass: rgba(255,255,255,0.8); }
+
+@layer components {
+  .card {
+    @apply bg-white/80 dark:bg-slate-800/60 backdrop-blur-md p-6 rounded-2xl shadow-xl;
+  }
+}
+
+.animate-soft { animation: fade-in-up 280ms ease-out; }
